@@ -23,7 +23,7 @@ Terraform atom that associates a subnet with a route table on AWS. It wraps `aws
 
 ```hcl
 module "route_table_association" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-route-table-association-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-route-table-association-aws.git?ref=v1.2.1"
 
   namespace = "eg"
   stage     = "prod"
